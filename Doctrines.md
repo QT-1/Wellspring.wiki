@@ -1,0 +1,1 @@
+## These are the Doctrines each hero subscribes to.
