@@ -1,0 +1,1 @@
+This page will discuss the resources used in Wellspring. Resources are necessary to play cards.
