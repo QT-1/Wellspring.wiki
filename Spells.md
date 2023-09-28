@@ -12,7 +12,7 @@ This can be in the following forms:
 
 Gear can persist after the equiped unit is killed, but remains on the tile the unit last occupied. 
 ### Item
-See [Items](github.com/QT-1/Wellspring/wiki/Items)
+See [Items](www.github.com/QT-1/Wellspring/wiki/Items)
 ### Summon
 [Summon](:/a73c8fce398b4e7a997391131fe70ecd)
 
