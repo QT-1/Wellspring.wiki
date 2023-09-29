@@ -35,4 +35,4 @@ This Unit takes no damage from Counter attacks.
 This Unit cannot be affected by Arts.
 
 ### Warcry
-This Effect occurs upon this Unit's death.
+This Effect occurs when this unit enters the battlefield.
