@@ -1,6 +1,3 @@
-
-Keywords
-
 # Keywords 
 Keywords are shorthand for certain abilities that are ubiquitous in the game of Wellspring. 
 
@@ -19,6 +16,9 @@ This Unit's Movement range is reduced by half.
 ### Flying
 This Unit can move through enemy Units, and ignores terrain during it's Movement.
 
+### Last Rites
+This Affect occurs upon this unit's death.
+
 ### Poisoned Strike
 This Unit deals lethal damage to Allies upon attack, and double damage to Heroes.
 
@@ -34,4 +34,5 @@ This Unit takes no damage from Counter attacks.
 ### Spellshield
 This Unit cannot be affected by Arts.
 
-
+### Warcry
+This Effect occurs upon this Unit's death.
