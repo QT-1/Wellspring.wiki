@@ -32,7 +32,7 @@ This Unit may use 2 Attack Actions before becoming Exhausted. It receives only 1
 This Unit takes no damage from Counter attacks.
 
 ### Spellshield
-This Unit cannot be affected by Arts.
+This Unit cannot be selected as a target by Arts.
 
 ### Warcry
 This Effect occurs when this unit enters the battlefield.
