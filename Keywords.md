@@ -28,11 +28,14 @@ This Unit can attack units up to 5 spaces away, and can only receive Counter Att
 ### Rapid Strike
 This Unit may use 2 Attack Actions before becoming Exhausted. It receives only 1 Counter Attack per defending Unit.
 
+### Root
+This Unit cannot use a Movement action for 3 turns. Root is lost once this Unit is attacked by any unit. (Attacks made by friendly units deal no damage to units with the Root Keyword)
+
 ### Sturdy
 This Unit takes no damage from Counter attacks.
 
 ### Spellshield
-This Unit cannot be selected as a target by Arts.
+This Unit cannot be affected by Arts.
 
 ### Warcry
-This Effect occurs when this unit enters the battlefield.
+This Effect occurs upon this Unit's death.
