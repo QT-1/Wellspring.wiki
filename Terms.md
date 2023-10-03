@@ -1,6 +1,3 @@
-
-Terms
-
 # Terms
 
 ### Action
@@ -29,5 +26,7 @@ Use a Unit's Movement Action to place the Unit up to 2 Tiles away
 An Object is anything occupying a tile on the battlefield that is not a Unit.
 ### Tile
 1 space on the Battlefield.
+### Unique
+This Unit or Object is not commonly found. Unique Units and Objects can't be placed on the Battlefield if the same Unit or Object currently exists on the Battlefield.
 ### Unit
 A Unit is any Ally, Hero, or Autonomous Item on the battlefield.
