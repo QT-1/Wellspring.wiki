@@ -4,6 +4,6 @@
 Ally Spells place Ally Units onto the Battlefield. These Units have their own Attack values and effects. 
 Allies move independently of the Hero Unit.
 ## Gear
-## Hero
+## [Hero](github.com/QT-1/Wellspring/wiki/Heroes)
 ## Item
 ## Wellspring
