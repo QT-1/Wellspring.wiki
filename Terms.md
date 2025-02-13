@@ -17,7 +17,7 @@ A Deck contains 60 cards total. Only 4 of any 1 card can be included in a Deck w
 ### Exhausted 
 Exhausted is the state a Unit possesses after entering the battlefield (unless it has Battle-Ready), after it has attacked, or after using an Alt.Action.
 ### Hand 
-A Player's Hand contains Cards the Player has immediate access to, and is able to cast. A Player's starting Hand contains 7 cards. If a player's hand exceeds 10, that player discards down to 1 at the end of their next turn.
+A Player's Hand contains Cards the Player has immediate access to, and is able to cast. A Player's starting Hand contains 7 cards. If a player's hand exceeds 10, that player discards down to 7 during the End Step.
 ### Lethal Damage 
 An amount of damage required to remove a unit from the battlefield.
 ### Move
